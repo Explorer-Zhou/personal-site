@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Site of Explorer Zhou</title>
+    <link>http://localhost:41281/</link>
+    <description>Recent content from Site of Explorer Zhou</description>
+    <generator>Hugo</generator>
+    <language>cn</language>
+    
+    <managingEditor>mister_chou@qq.com (Explorer Zhou)</managingEditor>
+    <webMaster>mister_chou@qq.com (Explorer Zhou)</webMaster>
+    
+    <copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright>
+    
+    <lastBuildDate>Mon, 20 Oct 2025 00:00:00 +0000</lastBuildDate>
+    
+    
+    <atom:link href="http://localhost:41281/index.xml" rel="self" type="application/rss&#43;xml" />
+    
+
+    
+    
+
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:41281/post/hello/</link>
+      <pubDate>Sun, 19 Oct 2025 00:00:00 &#43;0000</pubDate>
+      <author>mister_chou@qq.com (Explorer Zhou)</author>
+      <guid>http://localhost:41281/post/hello/</guid>
+      <description>
+        <![CDATA[<h1>Hello World</h1><p>Author: Explorer Zhou(mister_chou@qq.com)</p>
+        
+          <h1 id="这是网页上的第一篇文章">
+<a class="header-anchor" href="#%e8%bf%99%e6%98%af%e7%bd%91%e9%a1%b5%e4%b8%8a%e7%9a%84%e7%ac%ac%e4%b8%80%e7%af%87%e6%96%87%e7%ab%a0"></a>
+这是网页上的第一篇文章
+</h1><p><em>这是斜体脚注</em></p>
+<p>正文开始。</p>
+<p>《道德经》云：“天下万物生于有，有生于无”、“合抱之木，生于毫末；九层之台，起于累土”，搭建网页本来就是从无到有循序渐进的过程。而第一篇文章的出现，也就成为了理所当然。</p>
+<p>从内容来看，以上全是些正确的废话。不过考虑到网站构建的实际情况，我们还是把它当成一次实践探索吧。马克思讲从认知到实践是自我意识的第二个伟大飞跃，王阳明也说“知是行之始，行是知之成”，姑且先练练呗。</p>
+        
+        <hr><p>Published on 2025-10-19 at <a href='http://localhost:41281/'>Site of Explorer Zhou</a>, last modified on 2025-10-20</p>]]>
+      </description>
+      
+    </item>
+    
+  </channel>
+</rss>

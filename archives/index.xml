@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Site of Explorer Zhou</title>
+    <link>http://localhost:41281/archives/</link>
+    <description>Recent content from Site of Explorer Zhou</description>
+    <generator>Hugo</generator>
+    <language>cn</language>
+    
+    <managingEditor>mister_chou@qq.com (Explorer Zhou)</managingEditor>
+    <webMaster>mister_chou@qq.com (Explorer Zhou)</webMaster>
+    
+    <copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright>
+    
+    <lastBuildDate></lastBuildDate>
+    
+    
+    <atom:link href="http://localhost:41281/archives/index.xml" rel="self" type="application/rss&#43;xml" />
+    
+
+    
+  </channel>
+</rss>
